@@ -26,9 +26,9 @@ export default function RootLayout({ children }) {
   return (
     <html lang="en" className="locked" data-stage="gate" suppressHydrationWarning>
       <head>
-        <link rel="preload" as="image" href="/assets/doors.png" />
-        <link rel="preload" as="image" href="/assets/ganesh.png" />
-        <link rel="preload" as="image" href="/assets/sunset.png" />
+        <link rel="preload" as="image" type="image/webp" fetchPriority="high" href="/assets/doors.webp" />
+        <link rel="preload" as="image" type="image/webp" fetchPriority="high" href="/assets/ganesh.webp" />
+        <link rel="preload" as="image" type="image/webp" fetchPriority="high" href="/assets/sunset.webp" />
         <noscript><style dangerouslySetInnerHTML={{ __html: noscriptCss }} /></noscript>
       </head>
       <body suppressHydrationWarning>{children}</body>

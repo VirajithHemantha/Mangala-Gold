@@ -45,17 +45,17 @@ export default function Invitation() {
       <main className="col" id="main">
       
         <section className="hero" id="hero">
-          <div className="backdrop" aria-hidden="true"><img id="backdrop" src="/assets/sunset.png" alt="" width="1416" height="3330" /></div>
+          <div className="backdrop" aria-hidden="true"><img id="backdrop" src="/assets/sunset.webp" alt="" width="1416" height="3330" /></div>
           <div className="sanctum" aria-hidden="true"><div className="rays"></div></div>
       
           <div className="temple" id="temple">
-            <img className="temple-img" src="/assets/marble.png" width="887" height="1774" alt="" />
+            <img className="temple-img" src="/assets/marble.webp" width="887" height="1774" alt="" />
             <span className="niche-ring" aria-hidden="true"></span>
       
             <div className="idol" id="idol">
               <div className="idol-halo" aria-hidden="true"></div>
-              <img className="idol-art" src="/assets/ganesh.png" alt="Pillaiyar seated on a pink lotus" width="705" height="1100" />
-              <img className="gold-drawing" src="/assets/gold-pillaiyar.png" alt="" aria-hidden="true" />
+              <img className="idol-art" src="/assets/ganesh.webp" alt="Pillaiyar seated on a pink lotus" width="705" height="1100" />
+              <img className="gold-drawing" src="/assets/gold-pillaiyar.webp" alt="" aria-hidden="true" />
             </div>
       
             <div className="arch-text">
@@ -182,7 +182,7 @@ export default function Invitation() {
         </section>
       
         <section className="closing">
-          <img className="closing-art" src="/assets/couple.png" alt="Newlyweds seated beside the lagoon at dusk" width="1296" height="2304" loading="lazy" />
+          <img className="closing-art" src="/assets/couple.webp" alt="Newlyweds seated beside the lagoon at dusk" width="1296" height="2304" loading="lazy" />
           <div className="closing-text">
             <p className="tamil rv" lang="ta">உங்கள் வருகையும் வாழ்த்துகளுமே எங்கள் மகிழ்ச்சி!</p>
             <p className="closing-line rv">Your presence and blessings will mean so much to us.</p>

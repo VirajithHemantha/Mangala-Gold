@@ -138,7 +138,7 @@ button { cursor: pointer; }
     position: fixed;
     inset: -5%;
     z-index: -1;
-    background: url(/assets/sunset.png) center 34% / cover;
+    background: url(/assets/sunset.webp) center 34% / cover;
     filter: blur(26px) brightness(.42) saturate(1.1);
   }
   html { background: #1a050b; }
@@ -192,8 +192,8 @@ button { cursor: pointer; }
   transition: transform 1.75s cubic-bezier(.56, .02, .2, 1), filter 1.75s ease;
   will-change: transform;
 }
-.leaf-l { left: 17.59%; width: 32.18%; background-image: url(/assets/doors.png); transform-origin: left center; }
-.leaf-r { left: 49.77%; width: 32.64%; background-image: url(/assets/doors.png); transform-origin: right center; }
+.leaf-l { left: 17.59%; width: 32.18%; background-image: url(/assets/doors.webp); transform-origin: left center; }
+.leaf-r { left: 49.77%; width: 32.64%; background-image: url(/assets/doors.webp); transform-origin: right center; }
 [data-stage="open"] .leaf-l { transform: rotateY(84deg); filter: brightness(.5); }
 [data-stage="open"] .leaf-r { transform: rotateY(-84deg); filter: brightness(.5); }
 [data-stage="open"] .gate-art { transform: translate(-50%, -50%) scale(3.1); }
@@ -902,7 +902,7 @@ form { margin-top: 22px; text-align: left; }
   --gw:min(100%,calc(var(--vh)*.63));
   aspect-ratio:1049/1499;
   top:44%;
-  background:url(/assets/doors.png) center/100% 100%;
+  background:url(/assets/doors.webp) center/100% 100%;
 }
 .gate-light,.seal{left:17.6%;width:64.8%;top:24%;height:58%}
 .leaf{top:24%;height:58%;width:32.4%;background-size:308.642% 172.414%;background-position-y:57.143%}
