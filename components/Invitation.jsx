@@ -1,4 +1,20 @@
 /* eslint-disable @next/next/no-img-element */
+function Chapter({ n, ta, en }) {
+  return (
+    <header className="chapter rv" aria-label={en}>
+      <span className="chapter-num" aria-hidden="true">{n}</span>
+      <svg className="chapter-orn" viewBox="0 0 240 24" aria-hidden="true">
+        <path d="M4 12H92M148 12H236" stroke="currentColor" strokeWidth=".8" />
+        <path d="M60 12l6-3 6 3-6 3zM168 12l6-3 6 3-6 3z" fill="currentColor" opacity=".7" />
+        <path d="M120 2c5 5 5 15 0 20-5-5-5-15 0-20zM120 12c6-6 14-7 20-3-6 4-14 3-20 3zm0 0c-6-6-14-7-20-3 6 4 14 3 20 3z" fill="none" stroke="currentColor" strokeWidth=".9" />
+        <circle cx="96" cy="12" r="1.6" fill="currentColor" /><circle cx="144" cy="12" r="1.6" fill="currentColor" />
+      </svg>
+      <span className="chapter-ta" lang="ta">{ta}</span>
+      <span className="chapter-en">{en}</span>
+    </header>
+  );
+}
+
 export default function Invitation() {
   return (
     <>
@@ -59,6 +75,7 @@ export default function Invitation() {
         </section>
       
         <section className="sec invite" id="invite">
+          <Chapter n="I" ta="அன்பு அழைப்பு" en="The Invitation" />
           <p className="tamil rv" lang="ta">விநாயகப் பெருமானின் திருவருளுடன்</p>
           <p className="lead rv">With the blessings of Pillaiyar and our elders</p>
           <h2 className="name" data-split data-bind="brideFirst">Nilakshi</h2>
@@ -73,7 +90,7 @@ export default function Invitation() {
         </section>
       
         <section className="sec when">
-          <i className="rule rv" aria-hidden="true"></i>
+          <Chapter n="II" ta="நன்னாளும் இடமும்" en="The Day & The Place" />
           <p className="tamil rv" lang="ta" id="dateTa"></p>
           <div className="date rv" id="date">
             <span className="date-side" id="dateDay">Saturday</span>
@@ -88,6 +105,7 @@ export default function Invitation() {
         </section>
       
         <section className="sec count">
+          <Chapter n="III" ta="காத்திருக்கும் நேரம்" en="The Countdown" />
           <div className="framed rv">
             <p className="tamil" lang="ta">முகூர்த்தத்திற்கு இன்னும்</p><h2 className="title" data-plain>Until the muhurtham</h2>
             <div className="ticks" id="ticks" role="timer" aria-label="Time until the wedding">
@@ -101,6 +119,7 @@ export default function Invitation() {
         </section>
       
         <section className="sec rites-sec">
+          <Chapter n="IV" ta="மங்கல நிகழ்வுகள்" en="The Celebrations" />
           <p className="tamil rv" lang="ta">திருமண நிகழ்வுகள்</p><h2 className="title" data-split>Wedding events</h2>
           <ol className="rites" id="rites"></ol>
         </section>
@@ -117,6 +136,7 @@ export default function Invitation() {
         </section>
       
         <section className="sec rsvp" id="rsvp">
+          <Chapter n="V" ta="உங்கள் வருகை" en="Your Reply" />
           <div className="tablet" id="tablet">
             <div className="tablet-art" aria-hidden="true"></div>
             <div className="tablet-in">
@@ -169,6 +189,9 @@ export default function Invitation() {
             <p className="closing-names" data-split><span data-bind="brideFirst">Nilakshi</span> &amp; <span data-bind="groomFirst">Kabilan</span></p>
           </div>
         </section>
+        <footer className="credit">
+          <p>Want a beautiful wedding website like this? Create yours with <a target="_blank" rel="noreferrer" href="https://wa.me/94707819074">invitemint</a></p>
+        </footer>
       </main>
     </>
   );

@@ -990,3 +990,40 @@ form { margin-top: 22px; text-align: left; }
 .hero-names{font-size:calc(var(--col)*.086)}
 .closing-names{font-size:calc(var(--col)*.068)}
 .invite .name{font-size:calc(var(--col)*.134)}
+
+/* ============ CHAPTER HEADERS ============ */
+.chapter {
+  display: flex; flex-direction: column; align-items: center;
+  margin: 0 auto 2.4rem; color: var(--gold);
+}
+.chapter-num {
+  position: relative;
+  display: grid; place-items: center;
+  width: 46px; height: 46px; margin-bottom: .9rem;
+  color: var(--gold-lt); font: 500 .95rem/1 var(--caps); letter-spacing: .08em;
+}
+.chapter-num::before {
+  content: ""; position: absolute; inset: 6px;
+  border: 1px solid var(--gold); transform: rotate(45deg);
+  box-shadow: 0 0 0 4px rgba(217,178,106,.12), 0 0 18px rgba(240,217,162,.18);
+}
+.chapter-orn { width: min(240px, 72%); height: 24px; color: var(--gold); }
+.chapter-ta { margin-top: .7rem; color: var(--gold-lt); font: 400 1rem/1.6 Tamil, serif; }
+.chapter-en {
+  margin-top: .15rem; color: var(--ivory); opacity: .8;
+  font: 500 .7rem/1.4 var(--caps); letter-spacing: .32em; text-transform: uppercase;
+}
+.chapter.rv .chapter-orn { transform: scaleX(.3); transition: transform 1.4s var(--ease) .2s; }
+.chapter.rv.in .chapter-orn { transform: none; }
+.when, .count, .rites-sec, .rsvp { padding-top: 56px; }
+.sec + .sec::before {
+  content: ""; position: absolute; top: 0; left: 50%; width: 1px; height: 34px;
+  background: linear-gradient(to bottom, transparent, var(--gold));
+  opacity: .6;
+}
+
+/* ============ CREDIT FOOTER ============ */
+.credit { padding: 26px 24px 32px; text-align: center; background: var(--oxblood); border-top: 1px solid rgba(217,178,106,.45); }
+.credit p { margin: 0; color: #D4AF37; font: 400 .75rem/1.6 system-ui, sans-serif; letter-spacing: .05em; }
+.credit a { color: #fff; text-decoration: underline; text-underline-offset: 3px; transition: color .2s; }
+.credit a:hover { color: #D4AF37; }
