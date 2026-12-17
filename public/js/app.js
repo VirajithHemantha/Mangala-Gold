@@ -270,6 +270,8 @@
   }
 
   seal.addEventListener('click', open);
+  // Tapping anywhere on the gate (the doors or the Tamil text under them) opens it
+  gate.addEventListener('click', function (e) { if (e.target !== seal && !seal.contains(e.target)) open(); });
   // Go straight to the end with no transitions. Reading the style forces the
   // browser to apply the end state before transitions are switched back on.
   function jump() {
